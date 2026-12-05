@@ -98,6 +98,7 @@ on:
           - '不构建 (A16)'
           - "OnePlus-Ace2-5.10.236 (A16)"
           - "OnePlus-Ace2-Pro-5.15.180 (A16)"
+          - "OnePlus-Ace2-Pro-5.15.197 (A16)"
           - "OnePlus-Ace2V-5.10.236 (A16)"
           - "OnePlus-Ace3-5.15.167 (A16)"
           - "OnePlus-Ace3-5.15.180 (A16)"
